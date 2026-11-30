@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, #f3d7e6, #e6b3cc);
+    font-family: Arial, sans-serif;
+}
+
+.card{
+    background-color: white;
+    width: 300px;
+    height: 440px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+
+    transition: all 0.4s ease;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px 5px rgba(0, 0, 0, 0.2)
+}
+
+.heart{
+    position: absolute;
+    top: 400px;
+    right: 130px;
+    width: 30px;
+    height: 30px;
+    background-color: #ff6b6b;
+    transform: rotate(45deg);
+
+    transition: all 0.3s ease;
+}
+
+.heart::before, .heart::after{
+    content: '';
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: #ff6b6b;
+    border-radius: 50%;
+}
+
+.heart::after{
+    top: -15px;
+}
+
+.heart::before{
+    left: -15px;
+}
+
+
+
+
+.content{
+    padding: 30px;
+    text-align: center;
+}
+
+h1{
+    color: #ff6b6b;
+    margin-bottom: 20px;
+    transition:  0.3s ease;
+    font-size: 24px;
+}
+
+.card:hover h1{
+    transform: scale(1.1);
+}
+
+.flower-image{
+    width: 200px;
+    height: 150px;
+    margin: 20px auto;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    background: url("ghth.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+p{
+    color: #666666;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+.signature{
+    margin-top: 30px;
+    font-style: italic;
+    color: #999999;
+}
